@@ -88,7 +88,7 @@ AWS 資格学習で「次に何を覚えればいいか」が散らかる課題�
 
 ### 📊 GitHub Stats
 
-![fumi's stats](https://github-readme-stats.vercel.app/api?username=vincentmango-wen&show_icons=true&hide_border=true&theme=default&include_all_commits=true)
+![fumi's stats](https://github-readme-stats.vercel.app/api?username=vincentmango-wen&show_icons=true&hide_border=true&theme=default&v=2)
 
 ---
 
